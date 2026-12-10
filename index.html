@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Art of Baking ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff5f7;
+    color: #754653;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    background: #f8cbd7;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: bold;
+    color: #a64d68;
+}
+
+nav a {
+    text-decoration: none;
+    color: #754653;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    background: linear-gradient(120deg, #ffe5ec, #f8cbd7);
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    color: #a64d68;
+}
+
+.hero p {
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.hero img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 9px solid white;
+}
+
+.btn {
+    display: inline-block;
+    background: #c96f8b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a64d68;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #a64d68;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #98717b;
+    margin-bottom: 40px;
+}
+
+.about {
+    background: #fffafb;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+}
+
+.recipes {
+    background: #ffeef2;
+}
+
+.recipe-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #e9b8c5;
+    transition: 0.3s;
+    padding-bottom: 22px;
+}
+
+.recipe-card:hover {
+    transform: translateY(-8px);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.recipe-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #a64d68;
+    font-size: 23px;
+    margin: 18px 10px 8px;
+}
+
+.recipe-card p {
+    font-size: 13px;
+    padding: 0 18px;
+    line-height: 1.7;
+}
+
+.recipe-btn {
+    display: inline-block;
+    background: #e9a4b8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.recipe-btn:hover {
+    background: #a64d68;
+}
+
+.tips {
+    background: #fffafb;
+}
+
+.tip-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.tip {
+    background: #ffe5ec;
+    padding: 30px 20px;
+    border-radius: 15px;
+}
+
+.tip h3 {
+    color: #a64d68;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+}
+
+.tip p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.contact {
+    background: #f8cbd7;
+}
+
+.contact p {
+    margin: 12px 0;
+}
+
+footer {
+    background: #a64d68;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero img {
+        width: 270px;
+        height: 270px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">♡ The Art of Baking</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#tips">Tips</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+
+    <div class="hero-text">
+        <h1>Life is Better with a Little Sugar!</h1>
+
+        <p>
+        Welcome to The Art of Baking! Discover the joy of
+        creating delicious pastries, beautiful cakes, and
+        sweet treats. Every recipe is made with love,
+        creativity, and a sprinkle of happiness.
+        </p>
+
+        <a href="#recipes" class="btn">Explore Recipes ♡</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+         alt="Beautiful cake">
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2 class="section-title">About The Art of Baking</h2>
+    <p class="subtitle">A little sweetness in every creation ♡</p>
+
+    <p>
+    Baking is more than just mixing ingredients.
+    It is an art that combines passion, patience,
+    and creativity. From fluffy cupcakes to freshly
+    baked cookies, every creation tells a story.
+    Our goal is to inspire everyone to discover
+    their love for baking!
+    </p>
+
+</section>
+
+<!-- RECIPES -->
+<section class="recipes" id="recipes">
+
+    <h2 class="section-title">Our Sweet Recipes</h2>
+    <p class="subtitle">Choose your favorite treat and start baking! 🎀</p>
+
+    <div class="recipe-container">
+
+        <!-- STRAWBERRY CAKE -->
+        <div class="recipe-card">
+
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600"
+                 alt="Strawberry dessert">
+
+            <h3>Strawberry Cake</h3>
+
+            <p>
+            A sweet and delicious strawberry cake
+            perfect for special occasions.
+            </p>
+
+            <a class="recipe-btn"
+               href="https://sallysbakingaddiction.com/strawberry-cake/"
+               target="_blank" rel="noopener noreferrer">
+               View Recipe ♡
+            </a>
+
+        </div>
+
+        <!-- CHOCOLATE COOKIES -->
+        <div class="recipe-card">
+
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"
+                 alt="Chocolate cookies">
+
+            <h3>Chocolate Chip Cookies</h3>
+
+            <p>
+            Soft and chewy cookies filled with
+            delicious chocolate chips.
+            </p>
+
+            <a class="recipe-btn"
+               href="https://sallysbakingaddiction.com/chewy-chocolate-chip-cookies/"
+               target="_blank" rel="noopener noreferrer">
+               View Recipe ♡
+            </a>
+
+        </div>
+
+        <!-- CHOCOLATE CAKE -->
+        <div class="recipe-card">
+
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"
+                 alt="Chocolate cake">
+
+            <h3>Chocolate Cake</h3>
+
+            <p>
+            A rich, moist, and fluffy chocolate cake
+            for every celebration.
+            </p>
+
+            <a class="recipe-btn"
+               href="https://sallysbakingaddiction.com/triple-chocolate-cake/"
+               target="_blank" rel="noopener noreferrer">
+               View Recipe ♡
+            </a>
+
+        </div>
+
+        <!-- HOMEMADE BREAD -->
+        <div class="recipe-card">
+
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600"
+                 alt="Freshly baked bread">
+
+            <h3>Homemade Bread</h3>
+
+            <p>
+            Warm, soft, and freshly baked bread
+            made with simple ingredients.
+            </p>
+
+            <a class="recipe-btn"
+               href="https://sallysbakingaddiction.com/simply-sandwich-bread/"
+               target="_blank" rel="noopener noreferrer">
+               View Recipe ♡
+            </a>
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <a href="https://sallysbakingaddiction.com/recipe-catalog/"
+       target="_blank" rel="noopener noreferrer"
+       class="btn">
+       Discover More Recipes ♡
+    </a>
+
+</section>
+
+<!-- BAKING TIPS -->
+<section class="tips" id="tips">
+
+    <h2 class="section-title">Baking Tips & Tricks</h2>
+    <p class="subtitle">Little secrets for perfect baking! ♡</p>
+
+    <div class="tip-container">
+
+        <div class="tip">
+            <h3>♡ Measure Carefully</h3>
+            <p>Measure ingredients accurately for the best results.</p>
+        </div>
+
+        <div class="tip">
+            <h3>♡ Preheat Your Oven</h3>
+            <p>Always preheat your oven before baking.</p>
+        </div>
+
+        <div class="tip">
+            <h3>♡ Use Fresh Ingredients</h3>
+            <p>Fresh ingredients help your baked goods taste better.</p>
+        </div>
+
+        <div class="tip">
+            <h3>♡ Be Patient</h3>
+            <p>Give your creations enough time to bake and cool.</p>
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <a href="https://sallysbakingaddiction.com/category/baking-tips/"
+       target="_blank" rel="noopener noreferrer"
+       class="btn">
+       More Baking Tips ♡
+    </a>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Let's Bake Together!</h2>
+
+    <p>Have a question or want to share your baking creations?</p>
+    <p>We would love to hear from you! ♡</p>
+
+    <a href="mailto:hello@theartofbaking.com" class="btn">
+        Send Us an Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>♡ The Art of Baking | Made with Love & Sugar ♡</p>
+    <p>© 2026 All Rights Reserved.</p>
+
+    <p>
+        Recipe inspiration:
+        <a href="https://sallysbakingaddiction.com/"
+           target="_blank" rel="noopener noreferrer"
+           style="color:white;">
+           Sally's Baking
+        </a>
+    </p>
+
+</footer>
+
+</body>
+</html>
